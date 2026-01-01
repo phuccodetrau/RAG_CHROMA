@@ -1,0 +1,7 @@
+.env
+src/documents
+src/chromadb
+venv
+__pycache__/
+*.py[cod]
+*$py.class
